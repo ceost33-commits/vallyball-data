@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 08:03",
+  "last_updated": "2026-12-07 08:03",
   "mens": [
     {
       "id": "M20261031",
@@ -1093,32 +1093,32 @@
       "league": "KOVO남",
       "home": "현대캐피탈 스카이워커스",
       "away": "대한항공 점보스",
-      "status": "예정",
-      "set_score": "-",
+      "status": "종료",
+      "set_score": "3:0",
       "sets_detail": [],
-      "total_points": null,
+      "total_points": 140,
       "win_lose": {
         "match_no": "7687",
         "home_odds": 1.48,
         "away_odds": 2.11,
-        "winner": null,
+        "winner": "HOME",
         "favorite": "HOME",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.32,
+        "hit_type": "정배"
       },
       "handicap": {
         "match_no": "7688",
         "standard": -1.5,
         "home_odds": 2.03,
         "away_odds": 1.52,
-        "result": null
+        "result": "HOME"
       },
       "under_over": {
         "match_no": "7689",
         "standard": 184.5,
         "over_odds": 1.74,
         "under_odds": 1.74,
-        "result": null
+        "result": "UNDER"
       }
     }
   ],
@@ -2218,32 +2218,32 @@
       "league": "KOVO여",
       "home": "한국도로공사 하이패스",
       "away": "GS칼텍스 KIXX",
-      "status": "예정",
-      "set_score": "-",
+      "status": "종료",
+      "set_score": "1:3",
       "sets_detail": [],
-      "total_points": null,
+      "total_points": 188,
       "win_lose": {
         "match_no": "7716",
         "home_odds": 1.7,
         "away_odds": 1.78,
-        "winner": null,
+        "winner": "AWAY",
         "favorite": "HOME",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.84,
+        "hit_type": "역배"
       },
       "handicap": {
         "match_no": "7717",
         "standard": -1.5,
         "home_odds": 2.35,
         "away_odds": 1.38,
-        "result": null
+        "result": "AWAY"
       },
       "under_over": {
         "match_no": "7718",
         "standard": 185.5,
         "over_odds": 1.74,
         "under_odds": 1.74,
-        "result": null
+        "result": "OVER"
       }
     }
   ]
