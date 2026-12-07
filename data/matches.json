@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 08:03",
+  "last_updated": "2026-12-08 08:04",
   "mens": [
     {
       "id": "M20261031",
@@ -1119,6 +1119,41 @@
         "over_odds": 1.74,
         "under_odds": 1.74,
         "result": "UNDER"
+      }
+    },
+    {
+      "id": "M20261208",
+      "date": "2026-12-08 19:00",
+      "round": "프로토 승부식 145회차",
+      "league": "KOVO남",
+      "home": "KB손해보험 스타즈",
+      "away": "한국전력 빅스톰",
+      "status": "예정",
+      "set_score": "-",
+      "sets_detail": [],
+      "total_points": null,
+      "win_lose": {
+        "match_no": "7949",
+        "home_odds": 2.03,
+        "away_odds": 1.52,
+        "winner": null,
+        "favorite": "AWAY",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": "7950",
+        "standard": 1.5,
+        "home_odds": 1.48,
+        "away_odds": 2.11,
+        "result": null
+      },
+      "under_over": {
+        "match_no": "7951",
+        "standard": 187.5,
+        "over_odds": 1.74,
+        "under_odds": 1.74,
+        "result": null
       }
     }
   ],
@@ -2244,6 +2279,41 @@
         "over_odds": 1.74,
         "under_odds": 1.74,
         "result": "OVER"
+      }
+    },
+    {
+      "id": "W20261208",
+      "date": "2026-12-08 19:00",
+      "round": "프로토 승부식 145회차",
+      "league": "KOVO여",
+      "home": "흥국생명 핑크스파이더스",
+      "away": "IBK기업은행 알토스",
+      "status": "예정",
+      "set_score": "-",
+      "sets_detail": [],
+      "total_points": null,
+      "win_lose": {
+        "match_no": "7953",
+        "home_odds": 2.3,
+        "away_odds": 1.4,
+        "winner": null,
+        "favorite": "AWAY",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": "7954",
+        "standard": 1.5,
+        "home_odds": 1.66,
+        "away_odds": 1.83,
+        "result": null
+      },
+      "under_over": {
+        "match_no": "7955",
+        "standard": 182.5,
+        "over_odds": 1.74,
+        "under_odds": 1.74,
+        "result": null
       }
     }
   ]
