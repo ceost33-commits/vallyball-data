@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14 08:11",
+  "last_updated": "2026-12-15 08:06",
   "mens": [
     {
       "id": "M20261031",
@@ -1329,6 +1329,41 @@
         "over_odds": 1.74,
         "under_odds": 1.92,
         "result": "UNDER"
+      }
+    },
+    {
+      "id": "M20261215",
+      "date": "2026-12-15 19:00",
+      "round": "프로토 승부식 148회차",
+      "league": "KOVO남",
+      "home": "현대캐피탈 스카이워커스",
+      "away": "우리카드 우리WON",
+      "status": "예정",
+      "set_score": "-",
+      "sets_detail": [],
+      "total_points": null,
+      "win_lose": {
+        "match_no": "9171",
+        "home_odds": 1.2,
+        "away_odds": 3.16,
+        "winner": null,
+        "favorite": "HOME",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": "9172",
+        "standard": -1.5,
+        "home_odds": 1.55,
+        "away_odds": 1.98,
+        "result": null
+      },
+      "under_over": {
+        "match_no": "9173",
+        "standard": 183.5,
+        "over_odds": 1.74,
+        "under_odds": 1.74,
+        "result": null
       }
     }
   ],
@@ -2664,6 +2699,41 @@
         "over_odds": 1.79,
         "under_odds": 1.74,
         "result": "OVER"
+      }
+    },
+    {
+      "id": "W20261215",
+      "date": "2026-12-15 19:00",
+      "round": "프로토 승부식 148회차",
+      "league": "KOVO여",
+      "home": "한국도로공사 하이패스",
+      "away": "현대건설 힐스테이트",
+      "status": "예정",
+      "set_score": "-",
+      "sets_detail": [],
+      "total_points": null,
+      "win_lose": {
+        "match_no": "9175",
+        "home_odds": 1.25,
+        "away_odds": 2.86,
+        "winner": null,
+        "favorite": "HOME",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": "9176",
+        "standard": -1.5,
+        "home_odds": 1.59,
+        "away_odds": 1.92,
+        "result": null
+      },
+      "under_over": {
+        "match_no": "9177",
+        "standard": 180.5,
+        "over_odds": 1.74,
+        "under_odds": 1.74,
+        "result": null
       }
     }
   ]
