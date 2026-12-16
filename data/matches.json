@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 08:04",
+  "last_updated": "2026-12-17 08:08",
   "mens": [
     {
       "id": "M20261031",
@@ -1373,29 +1373,64 @@
       "league": "KOVO남",
       "home": "OK저축은행 읏맨",
       "away": "KB손해보험 스타즈",
+      "status": "종료",
+      "set_score": "3:1",
+      "sets_detail": [],
+      "total_points": 180,
+      "win_lose": {
+        "match_no": "9215",
+        "home_odds": 1.44,
+        "away_odds": 2.37,
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.44,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": "9216",
+        "standard": -1.5,
+        "home_odds": 1.96,
+        "away_odds": 1.65,
+        "result": "HOME"
+      },
+      "under_over": {
+        "match_no": "9217",
+        "standard": 185.5,
+        "over_odds": 1.76,
+        "under_odds": 1.81,
+        "result": "UNDER"
+      }
+    },
+    {
+      "id": "M20261217",
+      "date": "2026-12-17 19:00",
+      "round": "프로토 승부식 149회차",
+      "league": "KOVO남",
+      "home": "삼성화재 블루팡스",
+      "away": "대한항공 점보스",
       "status": "예정",
       "set_score": "-",
       "sets_detail": [],
       "total_points": null,
       "win_lose": {
-        "match_no": "9215",
-        "home_odds": 1.4,
-        "away_odds": 2.37,
+        "match_no": "9296",
+        "home_odds": 1.82,
+        "away_odds": 1.7,
         "winner": null,
-        "favorite": "HOME",
+        "favorite": "AWAY",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": "9216",
-        "standard": -1.5,
-        "home_odds": 1.89,
-        "away_odds": 1.65,
+        "match_no": "9297",
+        "standard": 1.5,
+        "home_odds": 1.37,
+        "away_odds": 2.46,
         "result": null
       },
       "under_over": {
-        "match_no": "9217",
-        "standard": 183.5,
+        "match_no": "9298",
+        "standard": 186.5,
         "over_odds": 1.76,
         "under_odds": 1.76,
         "result": null
@@ -2778,29 +2813,64 @@
       "league": "KOVO여",
       "home": "정관장 레드스파크스",
       "away": "흥국생명 핑크스파이더스",
+      "status": "종료",
+      "set_score": "3:1",
+      "sets_detail": [],
+      "total_points": 175,
+      "win_lose": {
+        "match_no": "9219",
+        "home_odds": 1.97,
+        "away_odds": 1.64,
+        "winner": "HOME",
+        "favorite": "AWAY",
+        "hit_odds": 1.97,
+        "hit_type": "역배"
+      },
+      "handicap": {
+        "match_no": "9220",
+        "standard": 1.5,
+        "home_odds": 1.52,
+        "away_odds": 2.24,
+        "result": "HOME"
+      },
+      "under_over": {
+        "match_no": "9221",
+        "standard": 184.5,
+        "over_odds": 1.76,
+        "under_odds": 1.81,
+        "result": "UNDER"
+      }
+    },
+    {
+      "id": "W20261217",
+      "date": "2026-12-17 19:00",
+      "round": "프로토 승부식 149회차",
+      "league": "KOVO여",
+      "home": "SOOP SOOPers",
+      "away": "GS칼텍스 서울Kixx",
       "status": "예정",
       "set_score": "-",
       "sets_detail": [],
       "total_points": null,
       "win_lose": {
-        "match_no": "9219",
-        "home_odds": 1.9,
-        "away_odds": 1.64,
+        "match_no": "9300",
+        "home_odds": 4.75,
+        "away_odds": 1.08,
         "winner": null,
         "favorite": "AWAY",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": "9220",
-        "standard": 1.5,
-        "home_odds": 1.45,
-        "away_odds": 2.24,
+        "match_no": "9301",
+        "standard": 2.5,
+        "home_odds": 1.53,
+        "away_odds": 2.07,
         "result": null
       },
       "under_over": {
-        "match_no": "9221",
-        "standard": 184.5,
+        "match_no": "9302",
+        "standard": 173.5,
         "over_odds": 1.76,
         "under_odds": 1.76,
         "result": null
