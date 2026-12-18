@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 08:08",
+  "last_updated": "2026-12-19 08:05",
   "mens": [
     {
       "id": "M20261031",
@@ -1443,29 +1443,64 @@
       "league": "KOVO남",
       "home": "한국전력 빅스톰",
       "away": "우리카드 우리WON",
+      "status": "종료",
+      "set_score": "3:0",
+      "sets_detail": [],
+      "total_points": 146,
+      "win_lose": {
+        "match_no": "9422",
+        "home_odds": 1.8,
+        "away_odds": 1.72,
+        "winner": "HOME",
+        "favorite": "AWAY",
+        "hit_odds": 1.63,
+        "hit_type": "역배"
+      },
+      "handicap": {
+        "match_no": "9423",
+        "standard": -1.5,
+        "home_odds": 2.37,
+        "away_odds": 2.49,
+        "result": "HOME"
+      },
+      "under_over": {
+        "match_no": "9424",
+        "standard": 187.5,
+        "over_odds": 1.76,
+        "under_odds": 1.86,
+        "result": "UNDER"
+      }
+    },
+    {
+      "id": "M20261219",
+      "date": "2026-12-19 14:00",
+      "round": "프로토 승부식 150회차",
+      "league": "KOVO남",
+      "home": "현대캐피탈 스카이워커스",
+      "away": "KB손해보험 스타즈",
       "status": "예정",
       "set_score": "-",
       "sets_detail": [],
       "total_points": null,
       "win_lose": {
-        "match_no": "9422",
-        "home_odds": 1.8,
-        "away_odds": 1.72,
+        "match_no": "9545",
+        "home_odds": 1.19,
+        "away_odds": 3.38,
         "winner": null,
-        "favorite": "AWAY",
+        "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": "9423",
-        "standard": 1.5,
-        "home_odds": 1.36,
-        "away_odds": 2.49,
+        "match_no": "9546",
+        "standard": -1.5,
+        "home_odds": 1.53,
+        "away_odds": 2.07,
         "result": null
       },
       "under_over": {
-        "match_no": "9424",
-        "standard": 187.5,
+        "match_no": "9547",
+        "standard": 184.5,
         "over_odds": 1.76,
         "under_odds": 1.76,
         "result": null
@@ -2918,29 +2953,64 @@
       "league": "KOVO여",
       "home": "IBK기업은행 알토스",
       "away": "현대건설 힐스테이트",
+      "status": "종료",
+      "set_score": "3:0",
+      "sets_detail": [],
+      "total_points": 141,
+      "win_lose": {
+        "match_no": "9426",
+        "home_odds": 1.28,
+        "away_odds": 2.82,
+        "winner": "HOME",
+        "favorite": "HOME",
+        "hit_odds": 1.28,
+        "hit_type": "정배"
+      },
+      "handicap": {
+        "match_no": "9427",
+        "standard": -1.5,
+        "home_odds": 1.58,
+        "away_odds": 1.91,
+        "result": "HOME"
+      },
+      "under_over": {
+        "match_no": "9428",
+        "standard": 180.5,
+        "over_odds": 1.76,
+        "under_odds": 1.94,
+        "result": "UNDER"
+      }
+    },
+    {
+      "id": "W20261219",
+      "date": "2026-12-19 16:00",
+      "round": "프로토 승부식 150회차",
+      "league": "KOVO여",
+      "home": "한국도로공사 하이패스",
+      "away": "흥국생명 핑크스파이더스",
       "status": "예정",
       "set_score": "-",
       "sets_detail": [],
       "total_points": null,
       "win_lose": {
-        "match_no": "9426",
-        "home_odds": 1.28,
-        "away_odds": 2.82,
+        "match_no": "9582",
+        "home_odds": 1.25,
+        "away_odds": 2.97,
         "winner": null,
         "favorite": "HOME",
         "hit_odds": null,
         "hit_type": null
       },
       "handicap": {
-        "match_no": "9427",
+        "match_no": "9583",
         "standard": -1.5,
-        "home_odds": 1.63,
-        "away_odds": 1.91,
+        "home_odds": 1.58,
+        "away_odds": 1.99,
         "result": null
       },
       "under_over": {
-        "match_no": "9428",
-        "standard": 180.5,
+        "match_no": "9584",
+        "standard": 181.5,
         "over_odds": 1.76,
         "under_odds": 1.76,
         "result": null
