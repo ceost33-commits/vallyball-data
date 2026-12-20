@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 08:05",
+  "last_updated": "2026-12-21 08:09",
   "mens": [
     {
       "id": "M20261031",
@@ -1513,32 +1513,34 @@
       "league": "KOVO남",
       "home": "삼성화재 블루팡스",
       "away": "OK저축은행 읏맨",
-      "status": "예정",
-      "set_score": "-",
+      "status": "종료",
+      "set_score": "3:0",
       "sets_detail": [],
-      "total_points": null,
+      "total_points": 138,
       "win_lose": {
         "match_no": "9757",
         "home_odds": 1.58,
         "away_odds": 1.99,
-        "winner": null,
+        "winner": "HOME",
         "favorite": "HOME",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.49,
+        "hit_type": "정배"
       },
       "handicap": {
         "match_no": "9758",
         "standard": -1.5,
         "home_odds": 2.22,
         "away_odds": 1.46,
-        "result": null
+        "result": "HOME",
+        "hit_odds": 2.05
       },
       "under_over": {
         "match_no": "9759",
         "standard": 186.5,
         "over_odds": 1.76,
         "under_odds": 1.76,
-        "result": null
+        "result": "UNDER",
+        "hit_odds": 1.87
       }
     }
   ],
@@ -3058,32 +3060,34 @@
       "league": "KOVO여",
       "home": "SOOP SOOPers",
       "away": "정관장 레드스파크스",
-      "status": "예정",
-      "set_score": "-",
+      "status": "종료",
+      "set_score": "2:3",
       "sets_detail": [],
-      "total_points": null,
+      "total_points": 221,
       "win_lose": {
         "match_no": "9770",
         "home_odds": 3.38,
         "away_odds": 1.19,
-        "winner": null,
+        "winner": "AWAY",
         "favorite": "AWAY",
-        "hit_odds": null,
-        "hit_type": null
+        "hit_odds": 1.23,
+        "hit_type": "정배"
       },
       "handicap": {
         "match_no": "9771",
         "standard": 1.5,
         "home_odds": 2.15,
         "away_odds": 1.49,
-        "result": null
+        "result": "HOME",
+        "hit_odds": 2.24
       },
       "under_over": {
         "match_no": "9772",
         "standard": 179.5,
         "over_odds": 1.76,
         "under_odds": 1.76,
-        "result": null
+        "result": "OVER",
+        "hit_odds": 1.71
       }
     }
   ]
