@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 08:05",
+  "last_updated": "2026-12-29 08:05",
   "mens": [
     {
       "id": "M20261031",
@@ -1763,6 +1763,43 @@
         "under_odds": 1.78,
         "result": "OVER",
         "hit_odds": 1.78
+      }
+    },
+    {
+      "id": "M20261229",
+      "date": "2026-12-29 19:00",
+      "round": "프로토 승부식 154회차",
+      "league": "KOVO남",
+      "home": "KB손해보험 스타즈",
+      "away": "대한항공 점보스",
+      "status": "예정",
+      "set_score": null,
+      "sets_detail": [],
+      "total_points": null,
+      "win_lose": {
+        "match_no": "0495",
+        "home_odds": 3.22,
+        "away_odds": 1.23,
+        "winner": null,
+        "favorite": "AWAY",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": "0496",
+        "standard": 1.5,
+        "home_odds": 2.02,
+        "away_odds": 1.59,
+        "result": null,
+        "hit_odds": null
+      },
+      "under_over": {
+        "match_no": "0497",
+        "standard": 181.5,
+        "over_odds": 1.78,
+        "under_odds": 1.78,
+        "result": null,
+        "hit_odds": null
       }
     }
   ],
@@ -3532,6 +3569,43 @@
         "under_odds": 1.78,
         "result": "OVER",
         "hit_odds": 1.78
+      }
+    },
+    {
+      "id": "W20261229",
+      "date": "2026-12-29 19:00",
+      "round": "프로토 승부식 154회차",
+      "league": "KOVO여",
+      "home": "GS칼텍스 서울Kixx",
+      "away": "흥국생명 핑크스파이더스",
+      "status": "예정",
+      "set_score": null,
+      "sets_detail": [],
+      "total_points": null,
+      "win_lose": {
+        "match_no": "0499",
+        "home_odds": 1.25,
+        "away_odds": 3.09,
+        "winner": null,
+        "favorite": "HOME",
+        "hit_odds": null,
+        "hit_type": null
+      },
+      "handicap": {
+        "match_no": "0500",
+        "standard": -1.5,
+        "home_odds": 1.58,
+        "away_odds": 2.04,
+        "result": null,
+        "hit_odds": null
+      },
+      "under_over": {
+        "match_no": "0501",
+        "standard": 178.5,
+        "over_odds": 1.78,
+        "under_odds": 1.78,
+        "result": null,
+        "hit_odds": null
       }
     }
   ]
